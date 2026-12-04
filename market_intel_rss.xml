@@ -7,30 +7,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:11:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:49:22 +0000</lastBuildDate>
     <item>
       <title>Meta: Meta Update</title>
-      <link>https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents/</link>
-      <description>Since 2017, Messenger Kids has helped millions of families stay connected. Wedeveloped Messenger Kidswith input from thousands of parents and dozens of experts in child development, online safety and children’s media and technology. It has grown into a service that’s loved and trusted by families around the world. Kids use it to chat with grandparents, send photos to cousins and keep in touch with friends, all with parents in control.
+      <link>https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/</link>
+      <description>People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’srequirements under the Digital Markets Act (DMA). Last year we rolled outone-to-one messaging. Today we’re taking the next step and starting to roll out third-party group chats.
 
-Today, we’re announcing updates to Messenger Kids to give parents even more visibility and control over their children’s experience. Following months of consultation with parents and youth wellbeing experts, we’re moving Messenger Kids from a standalone app to an experience within the Messenger app. Parents will be able to see more of what their kids are sharing, and supervise all their children’s Meta accounts from Family Center — whether those are Teen Accounts or Messenger Kids profiles.
+WhatsApp users inEuropewho have turned on third-party chats can now start a group, or join one, with people using a supported third-party app. Group chats work just like one-to-one third-party chats. You can share text, photos, videos, files and voice messages.
 
-Importantly, having a Messenger Kids profile in the Messenger app doesn’t create a Facebook account, nor does it give kids access to Facebook features or experiences. Messenger Kids profiles are not searchable or discoverable on Facebook. Just like the Messenger Kids app, chats with Messenger Kids profiles won’t be end-to-end encrypted.
+Balsio(formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon. We are also working closely with more partners to roll out interoperability for one-to-one and group chats to other third-party services.
 
-Existing Messenger Kids accounts will be gradually moved over to Messenger Kids profiles in the Messenger app over the coming months. Here’s how it works:</description>
-      <pubDate>Thu, 03 Dec 2026 17:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta: Meta Update</title>
-      <link>https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/</link>
-      <description>Starting today, Muse Charm, the device that gives you a new way to talk to your personal AI agent, is also available at Meta Lab stores while supplies last*. It’s $299 and this first run is limited, so grab one while you can.
-
-Millions of people already use Muse to book appointments, fill grocery carts, track flight prices and keep up with tasks that need follow-up. Muse Charm is the same Muse that remembers what matters to you, ready to help even when you’re away from your phone or computer, or not wearing your AI glasses.
-
-Muse Charm is built for one thing: it lets you take whatever’s on your mind and quickly hand it off to your Muse to get done. Press the button with a built-in fingerprint sensor, say or show what you want, and your Muse handles it. No apps or phone notifications that pull you away.
-
-Muse Charm goes everywhere you go and puts your Muse front and center with the whole screen to itself. You choose its name, look, and voice. The whole interface is personalized around your Muse. Its outfits and animations change as you use it, so the more you do together, the more its personality comes through. Your Muse even reacts to how you handle the device: it tumbles when you flip it over and offers a little surprise when you plug it in to charge. Give Muse Charm a spin to discover its fidget spinner, or take a moment to play pinball or a puzzle with it.</description>
-      <pubDate>Thu, 03 Dec 2026 14:00:27 +0000</pubDate>
+Our work to bring group messaging to third-party chats follows the same three principles we set out last year.</description>
+      <pubDate>Fri, 04 Dec 2026 10:00:25 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic: 2026 Usage Policy update</title>
