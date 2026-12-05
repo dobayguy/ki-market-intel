@@ -7,19 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:49:22 +0000</lastBuildDate>
-    <item>
-      <title>Meta: Meta Update</title>
-      <link>https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/</link>
-      <description>People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’srequirements under the Digital Markets Act (DMA). Last year we rolled outone-to-one messaging. Today we’re taking the next step and starting to roll out third-party group chats.
-
-WhatsApp users inEuropewho have turned on third-party chats can now start a group, or join one, with people using a supported third-party app. Group chats work just like one-to-one third-party chats. You can share text, photos, videos, files and voice messages.
-
-Balsio(formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon. We are also working closely with more partners to roll out interoperability for one-to-one and group chats to other third-party services.
-
-Our work to bring group messaging to third-party chats follows the same three principles we set out last year.</description>
-      <pubDate>Fri, 04 Dec 2026 10:00:25 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 03:07:11 +0000</lastBuildDate>
     <item>
       <title>Anthropic: 2026 Usage Policy update</title>
       <link>https://www.anthropic.com/news/2026-usage-policy-update</link>
